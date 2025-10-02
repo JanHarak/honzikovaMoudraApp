@@ -1,0 +1,42 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.HonzikovaMoudra" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorSecondary">@color/black</item>
+
+    </style>
+
+
+    <color name="textColor">@color/black</color>
+    <color name="strokeColor">@color/black</color>
+    <color name="cardColor">@color/white</color>
+
+    <style name="Theme.HonzikovaMoudra" parent="Base.Theme.HonzikovaMoudra" />
+
+    <style name="AppTheme.Toolbar" parent="Widget.AppCompat.SearchView">
+        <!--This line changes the color of text in Toolbar-->
+        <item name="android:textColorPrimary">@color/white</item>
+        <!--This line changes the color of icons in toolbar (back, overflow menu icons)-->
+        <item name="android:textColorSecondary">@color/white</item>
+        <item name="android:textColorHint">@color/white</item>
+    </style>
+
+    <style name="Theme.HonzikovaMoudra.AppWidgetContainerParent" parent="@android:style/Theme.DeviceDefault">
+        <!-- Radius of the outer bound of widgets to make the rounded corners -->
+        <item name="appWidgetRadius">16dp</item>
+        <item name="android:textColorPrimary">@color/textColorDay</item>
+        <!--
+        Radius of the inner view's bound of widgets to make the rounded corners.
+        It needs to be 8dp or less than the value of appWidgetRadius
+        -->
+        <item name="appWidgetInnerRadius">8dp</item>
+    </style>
+
+    <style name="Theme.HonzikovaMoudra.AppWidgetContainer" parent="Theme.HonzikovaMoudra.AppWidgetContainerParent">
+        <!-- Apply padding to avoid the content of the widget colliding with the rounded corners -->
+        <item name="appWidgetPadding">16dp</item>
+        <item name="android:textColorPrimary">@color/textColorDay</item>
+    </style>
+
+</resources>

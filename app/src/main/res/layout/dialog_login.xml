@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/editTextUsername"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:minHeight="48dp"
+        android:hint="Username"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/editTextPassword"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:minHeight="48dp"
+        android:hint="Password"
+        android:inputType="textPassword" />
+
+
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switchRemember"
+            android:layout_height="wrap_content"
+    android:layout_width="match_parent"
+    android:text="Zapamatovat  "
+    android:textSize="12sp"
+    android:gravity="center|right"
+    android:textColor="@color/primary"/>
+
+</LinearLayout>

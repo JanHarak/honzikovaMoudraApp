@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Honzíkova moudra</string>
+    <string name="author">© Jan Harák</string>
+    <string name="MoudroIdLabel">Moudro #</string>
+    <string name="todayMoudroLabelWidget">Honzíkovo moudro pro dnešní den</string>
+    <string name="moudroExample">Víc je víc než míň</string>
+    <string name="fbicon">fbIcon</string>
+    <string name="adminIcon">adminListIcon</string>
+    <string name="search_hint">Vyhledat</string>
+    <string name="appwidget_text">EXAMPLE</string>
+    <string name="add_widget">Add widget</string>
+    <string name="app_widget_description">Widget pro odbržení Honzíkova moudra na každý den</string>
+</resources>

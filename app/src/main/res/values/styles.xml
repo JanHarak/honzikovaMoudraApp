@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="MyActionBarTheme" parent="ThemeOverlay.AppCompat.Dark.ActionBar">
+        <item name="android:textColorPrimary">@color/white</item>
+    </style>
+
+    <style name="Widget.HonzikovaMoudra.AppWidget.Container" parent="android:Widget">
+        <item name="android:id">@android:id/background</item>
+        <item name="android:background">?android:attr/colorBackground</item>
+    </style>
+
+    <style name="Widget.HonzikovaMoudra.AppWidget.InnerView" parent="android:Widget">
+        <item name="android:background">?android:attr/colorBackground</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+    </style>
+
+
+        <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+            <item name="colorPrimary">@color/textColorDay</item>
+            <!-- Další vlastnosti tématu pro denní režim -->
+        </style>
+
+        <style name="AppTheme.Dark" parent="Theme.AppCompat">
+            <item name="colorPrimary">@color/textColorNight</item>
+            <!-- Další vlastnosti tématu pro noční režim -->
+        </style>
+
+
+</resources>
